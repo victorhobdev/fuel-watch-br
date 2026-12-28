@@ -101,3 +101,9 @@ Os comandos acima reproduzem a primeira fatia local RJ/gasolina/2026H1. Para a s
 [Modelo de dados](docs/data-model.md) · [Contrato histórico](docs/history-contract.md) · [Implantação](docs/deployment.md) · [Segurança](docs/security-matrix.md) · [Consumo](docs/consumption.md) · [Roteiro de demonstração](docs/demo.md)
 
 Fontes: [ANP — série histórica de preços](https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis), [IBGE — localidades](https://servicodados.ibge.gov.br/api/docs/localidades), [INMET](https://portal.inmet.gov.br/). Código e documentação são do projeto; as fontes mantêm sua autoria e condições de uso. Dados brutos, credenciais, caches de autenticação e bindings privados ficam fora do repositório.
+
+## Licença
+
+O código e a documentação de autoria do projeto estão disponíveis sob a [licença MIT](LICENSE).
+
+A licença MIT do projeto não se aplica aos dados da ANP, do IBGE e do INMET nem a outros materiais de terceiros. Cada fonte e dependência mantém suas próprias condições de uso.
